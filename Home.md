@@ -31,3 +31,6 @@
 
 ## 参考文献
 * [ECMA-48]: [Standard ECMA-48 Control Functions for Coded Character Sets 5th edition (June 1991)](http://www.ecma-international.org/publications/standards/Ecma-048.htm)
+* xterm
+  * https://invisible-island.net/xterm/manpage/xterm.html
+  * https://invisible-island.net/xterm/ctlseqs/ctlseqs.html
