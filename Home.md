@@ -23,6 +23,7 @@
      * 前半4bitの 0b0100(=4) が Column Number
      * 後半4bitの 0b1011(=11) が Row Number 
    * 2Kの場合、Intermediate Byteが2になるはずだから、Table 4を参照すべきな気がするがよくわからない。
+     * 2は、Parameter Byteかも。
 
 4. 8.3.41 EL - ERASE IN LINE
    * `EL` の定義をみると、パラメータの2は、
