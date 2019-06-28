@@ -34,3 +34,4 @@
 * xterm
   * https://invisible-island.net/xterm/manpage/xterm.html
   * https://invisible-island.net/xterm/ctlseqs/ctlseqs.html
+  * charproc.cとVTPrsTbl.cが参考になる。
